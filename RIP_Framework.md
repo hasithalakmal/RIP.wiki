@@ -134,3 +134,47 @@ In hear you will have REST API details
     `"emial": "ghasithalakmal@gmail.com"`
   `}`
 `]`
+
+
+## Project Management
+
+### Project Registration Service
+* End Point - http://localhost:8084/RIP_Framework/project
+* HTTP Method - POST
+* Sample Message Body -`{`
+    `"project_name": "testapp123",`
+    `"userName": "ghasithalakmal@gmail.com",`
+    `"version": "1.2.3",`
+    `"date_time": "2015-05-05 22:21:02"`
+  `}`
+* consumer content Type - Application/JSON
+* Producer content Type - Application/JSON
+* Sample Output -`{`
+  `"serverUsed": "localhost/127.0.0.1:27017",`
+  `"connectionId": 39,`
+  `"n": 0,`
+  `"syncMillis": 0,`
+  `"writtenTo": null,`
+  `"err": null,`
+  `"ok": 1`
+`}`
+
+
+
+***
+
+### Project Deletion Service
+* End Point - http://localhost:8084/RIP_Framework/project/{projectName}/{version}
+* HTTP Method - DELETE
+* Sample Message Body -
+* consumer content Type - Application/JSON
+* Producer content Type - Application/JSON
+* Sample Output -`{`
+  `"serverUsed": "localhost/127.0.0.1:27017",`
+  `"connectionId": 40,`
+  `"n": 1,`
+  `"syncMillis": 0,`
+  `"writtenTo": null,`
+  `"err": null,`
+  `"ok": 1`
+`}`
