@@ -52,26 +52,18 @@ In hear you will have REST API details
 
 ***
 
-### User Update Service
-* End Point - http://localhost:8084/RIP_Framework/user
-* HTTP Method - PUT
-* Sample Message Body - `{`
-    `"user_name": "hasitha",`
-    `"password": "abc",`
-    `"mobile": 717584227,`
-    `"adress" : "aaaaab",`
-    `"emial": "ghasithalakmal@gmail.com"`
-`}`
-* consumer content Type - Application/JSON
+### User Delete Service
+* End Point - http://localhost:8084/RIP_Framework/user/{user_name}
+* HTTP Method - DELETE
+* Sample Message Body - 
+* consumer content Type - 
 * Producer content Type - Application/JSON
-* Sample Output -`{`
+* Sample Output - `{`
   `"serverUsed": "localhost/127.0.0.1:27017",`
-  `"connectionId": 44,`
-  `"updatedExisting": true,`
+  `"connectionId": 48,`
   `"n": 1,`
   `"syncMillis": 0,`
   `"writtenTo": null,`
   `"err": null,`
   `"ok": 1`
 `}`
-
