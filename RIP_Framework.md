@@ -95,3 +95,42 @@ In hear you will have REST API details
 `{`
   `"user_name": null`
 `}`
+
+
+***
+
+### Select All Users Service
+* End Point - http://localhost:8084/RIP_Framework/user
+* HTTP Method - GET
+* Sample Message Body - 
+* consumer content Type - 
+* Producer content Type - Application/JSON
+* Sample Output - `[`
+  `{`
+    `"_id": {`
+      `"time": 1473813900000,`
+      `"new": false,`
+      `"inc": 118797521,`
+      `"timeSecond": 1473813900,`
+      `"machine": 1143791089`
+    `},`
+    `"user_name": "hasitha",`
+    `"password": "abc",`
+    `"mobile": 717584227,`
+    `"adress": "aaaaab",`
+    `"emial": "ghasithalakmal@gmail.com"`
+  `},`
+  `{`
+    `"_id": {`
+      `"time": 1473817933000,`
+      `"new": false,`
+      `"inc": -1184427447,`
+      `"timeSecond": 1473817933,`
+      `"machine": 1143756246`
+    `},`
+    `"user_name": "lakmal",`
+    `"password": "abc",`
+    `"mobile": 717584227,`
+    `"emial": "ghasithalakmal@gmail.com"`
+  `}`
+`]`
