@@ -91,6 +91,7 @@ In hear you will have REST API details
   `"emial": "ghasithalakmal@gmail.com"`
 `}`
 
-2. `{`
+2. if User dose not Exist
+`{`
   `"user_name": null`
 `}`
