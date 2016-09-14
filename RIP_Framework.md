@@ -78,6 +78,7 @@ In hear you will have REST API details
 * consumer content Type - 
 * Producer content Type - Application/JSON
 * Sample Output - 
+
 1. if User Exist
 `{`
   `"_id": {`
