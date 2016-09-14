@@ -67,3 +67,28 @@ In hear you will have REST API details
   `"err": null,`
   `"ok": 1`
 `}`
+
+
+***
+
+### User Delete Service
+* End Point - http://localhost:8084/RIP_Framework/user/{user_name}
+* HTTP Method - GET
+* Sample Message Body - 
+* consumer content Type - 
+* Producer content Type - Application/JSON
+* Sample Output - 1. if User Exist
+`{`
+  `"_id": {`
+    `"$oid": "57d89d8c442cddf10714b4d1"`
+  `},`
+  `"user_name": "hasitha",`
+  `"password": "abc",`
+  `"mobile": 717584227,`
+  `"adress": "aaaaab",`
+  `"emial": "ghasithalakmal@gmail.com"`
+`}`
+
+2. {
+  "user_name": null
+}
