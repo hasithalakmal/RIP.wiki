@@ -143,7 +143,7 @@ In hear you will have REST API details
 * HTTP Method - POST
 * Sample Message Body -`{`
     `"project_name": "testapp123",`
-    `"userName": "ghasithalakmal@gmail.com",`
+    `"user_name": "ghasithalakmal@gmail.com",`
     `"version": "1.2.3",`
     `"date_time": "2015-05-05 22:21:02"`
   `}`
