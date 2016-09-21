@@ -21,4 +21,9 @@
 
 
 
+# Run JMeter 
+* open cmd
+* `E:\Software Setups\Software Engineering\Testing Tools\apache-jmeter-3.0\apache-jmeter-3.0\bin`
+* `jmeter`
+
 
