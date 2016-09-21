@@ -14,6 +14,10 @@
 * open cmd
 * `cd E:\Software Setups\Software Engineering\Configerations\sonarqube-5.3\sonarqube-5.3\bin\windows-x86-64`
 * `StartSonar`
+* cd E:\4thYearProject\GIT
+* `mvn sonar:sonar`
+* Run `http://localhost:9000/`
+
 
 
 
