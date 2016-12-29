@@ -1,7 +1,7 @@
 # Run MongoDB
 * open cmd
 * `cd C:\Program Files\MongoDB\Server\3.2\bin`
-* `mongod --dbpath "E:\4thYearProject\Development\MongoDB"`
+* `mongod --dbpath "D:\4thYearProject\Development\MongoDB"`
 
 
 # Run Jenkins
@@ -13,9 +13,9 @@
 
 # Run SonarQube
 * open cmd
-* `cd E:\Software Setups\Software Engineering\Configerations\sonarqube-5.3\sonarqube-5.3\bin\windows-x86-64`
+* `cd D:\Software Setups\Software Engineering\Configerations\sonarqube-5.3\sonarqube-5.3\bin\windows-x86-64`
 * `StartSonar`
-* cd E:\4thYearProject\GIT
+* cd D:\Accademic\4thYearProject\Dev\GIT
 * `mvn sonar:sonar`
 * Run `http://localhost:9000/`
 
@@ -23,7 +23,7 @@
 
 # Run JMeter 
 * open cmd
-* `E:\Software Setups\Software Engineering\Testing Tools\apache-jmeter-3.0\apache-jmeter-3.0\bin`
+* `D:\Software Setups\Software Engineering\Testing Tools\apache-jmeter-3.0\apache-jmeter-3.0\bin`
 * `jmeter`
 
 
