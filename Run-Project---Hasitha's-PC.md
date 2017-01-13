@@ -1,7 +1,7 @@
 # Run MongoDB
 * open cmd
 * `cd C:\Program Files\MongoDB\Server\3.2\bin`
-* `mongod --dbpath "D:\4thYearProject\Development\MongoDB"`
+* `mongod --dbpath "D:\Accademic\4thYearProject\Development\MongoDB"`
 
 
 # Run Jenkins
